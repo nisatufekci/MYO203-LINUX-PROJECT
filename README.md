@@ -8,4 +8,4 @@ Numara
 2. [Kali L...](https://btkaka...)
 
 ## GIF 
-[!gif](link)
+![gif](https://github.com/nisatufekci/MYO203-LINUX-PROJECT/blob/main/tty.gif)
